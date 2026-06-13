@@ -1,0 +1,13 @@
+**/obj/
+**/bin/
+**/.devcontainer/
+**/.vscode/
+**/.vs/
+BackupProject.exe
+**/*.exe
+**/output/
+**/old/
+**/junk/
+**/*.skb
+**/*.csproj.user
+spiral-F_Cu.gbr
